@@ -14,7 +14,6 @@ import type { GuestDreamStory } from "@/lib/api";
 import { signInWithGoogle } from "@/lib/google-sign-in";
 import { GUEST_DREAM_MAX_LENGTH, savePendingGuestDream } from "@/lib/guest-dream";
 import { BookOpen, ChevronDown, Moon } from "lucide-react";
-import { toast } from "sonner";
 import { EMOTION_OPTIONS, GENRE_OPTIONS, MOOD_OPTIONS } from "@/lib/constants";
 import { offerMorningReminder } from "@/lib/push-reminder";
 import { trackEvent } from "@/lib/analytics";

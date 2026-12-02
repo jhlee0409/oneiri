@@ -38,13 +38,11 @@ export const ImageWithFallback = forwardRef<
   ) => {
     const [imageError, setImageError] = useState(false);
     const [fallbackError, setFallbackError] = useState(false);
-    const [isLoading, setIsLoading] = useState(true);
 
     const handleError = (
       event: React.SyntheticEvent<HTMLImageElement, Event>
     ) => {
       setImageError(true);
-      setIsLoading(false);
       // 커스텀 onError가 있으면 실행
       onError?.(event);
     };
@@ -53,13 +51,8 @@ export const ImageWithFallback = forwardRef<
       event: React.SyntheticEvent<HTMLImageElement, Event>
     ) => {
       setFallbackError(true);
-      setIsLoading(false);
       // 커스텀 onError가 있으면 실행
       onError?.(event);
-    };
-
-    const handleLoad = () => {
-      setIsLoading(false);
     };
 
     // 메인 이미지 실패했지만 fallback 이미지가 있고 아직 fallback 실패하지 않은 경우
@@ -72,7 +65,6 @@ export const ImageWithFallback = forwardRef<
             src={fallbackSrc}
             alt={alt}
             className={className}
-            onLoad={handleLoad}
             onError={handleFallbackError}
           />
         </div>
@@ -99,7 +91,6 @@ export const ImageWithFallback = forwardRef<
           alt={alt}
           className={className}
           onError={handleError}
-          onLoad={handleLoad}
           placeholder={showBlurPlaceholder ? "blur" : "empty"}
           blurDataURL={showBlurPlaceholder ? blurDataURL : undefined}
         />

@@ -249,7 +249,7 @@ export default function NewAnalysisClient() {
                                 구체적 감정 표현
                               </h3>
                               <p className="text-xs text-muted-foreground leading-relaxed">
-                                '기뻤다' 보다는 '가슴 벅차게 기뻤다'처럼
+                                &apos;기뻤다&apos; 보다는 &apos;가슴 벅차게 기뻤다&apos;처럼
                                 구체적으로 표현해보세요.
                               </p>
                             </div>

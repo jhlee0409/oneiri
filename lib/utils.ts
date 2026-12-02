@@ -153,7 +153,7 @@ export const clipboard = {
     try {
       await navigator.clipboard.writeText(text);
       return true;
-    } catch (error) {
+    } catch {
       // Fallback for older browsers
       try {
         const textArea = document.createElement("textarea");

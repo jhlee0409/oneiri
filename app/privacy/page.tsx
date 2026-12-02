@@ -16,7 +16,7 @@ export default function PrivacyPage() {
 
           <div className="prose prose-lg max-w-none oneiri-text-primary/90 leading-relaxed">
             <p className="mb-6">
-              Oneiri(이하 "Oneiri"라 합니다)는 이용자의 개인정보를 중요하게
+              Oneiri(이하 &quot;Oneiri&quot;라 합니다)는 이용자의 개인정보를 중요하게
               생각하며, 『개인정보 보호법』 등 관련 법령을 준수하여 안전하게
               관리하고 있습니다. 본 개인정보처리방침은 Oneiri가 수집하는
               개인정보 항목, 이용 목적, 보유 및 이용 기간, 제3자 제공, 처리
