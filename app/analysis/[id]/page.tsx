@@ -410,7 +410,7 @@ async function AnalysisReportContent({
               <CardContent className="pt-6">
                 <div className="text-center">
                   <p className="text-sm sm:text-base leading-relaxed font-medium text-muted-foreground italic">
-                    "{reportData.report_data.oneiriNote}"
+                    &quot;{reportData.report_data.oneiriNote}&quot;
                   </p>
                   <div className="mt-4 text-xs text-muted-foreground">
                     — Oneiri

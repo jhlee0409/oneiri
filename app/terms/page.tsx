@@ -16,7 +16,7 @@ export default function TermsPage() {
 
           <div className="prose prose-lg max-w-none oneiri-text-primary/90 leading-relaxed">
             <p className="mb-6">
-              본 약관은 Oneiri(이하 "Oneiri")가 제공하는 서비스의 이용과
+              본 약관은 Oneiri(이하 &quot;Oneiri&quot;)가 제공하는 서비스의 이용과
               관련하여 Oneiri와 이용자 간의 권리, 의무 및 책임사항, 이용 조건
               등을 규정합니다.
               <br />
@@ -29,15 +29,15 @@ export default function TermsPage() {
               </h2>
               <ul className="list-disc pl-8 space-y-2">
                 <li>
-                  <strong>"이용자"</strong>란 Oneiri가 제공하는 서비스를
+                  <strong>&quot;이용자&quot;</strong>란 Oneiri가 제공하는 서비스를
                   이용하는 모든 자를 말합니다.
                 </li>
                 <li>
-                  <strong>"콘텐츠"</strong>란 텍스트, 이미지, 영상 등 Oneiri에서
+                  <strong>&quot;콘텐츠&quot;</strong>란 텍스트, 이미지, 영상 등 Oneiri에서
                   제공하거나 이용자가 생성/게시하는 모든 정보를 의미합니다.
                 </li>
                 <li>
-                  <strong>"꿈 이야기"</strong>란 이용자가 입력한 꿈의 조각들을
+                  <strong>&quot;꿈 이야기&quot;</strong>란 이용자가 입력한 꿈의 조각들을
                   바탕으로 AI가 생성한 이야기 콘텐츠를 의미합니다.
                 </li>
               </ul>
@@ -165,7 +165,7 @@ export default function TermsPage() {
                   <ul className="list-disc pl-8 space-y-2 text-text-secondary">
                     <li>
                       <strong>출처 표기:</strong> AI 생성 콘텐츠를 공유 시
-                      "Oneiri AI로 생성됨" 표기 권장
+                      &quot;Oneiri AI로 생성됨&quot; 표기 권장
                     </li>
                     <li>
                       <strong>개인적 사용:</strong> 생성된 콘텐츠는 개인적 감상

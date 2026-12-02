@@ -46,7 +46,7 @@ export function RelatedSymbols({ symbols }: RelatedSymbolsProps) {
 
                   {/* 성찰 질문 */}
                   <p className="text-sm text-muted-foreground leading-relaxed italic">
-                    "{symbol.question}"
+                    &quot;{symbol.question}&quot;
                   </p>
                 </div>
 
